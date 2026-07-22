@@ -13,6 +13,14 @@
 {기술명}-lab/
 ├── README.md       # 실험 목적, 결과 요약
 └── src/            # 실험 코드
+
+algorithm/src/main/java/
+├── leetcode/
+│   └── lc{번호}/
+│       └── Main.java
+└── programmers/
+    └── {문제명}/
+        └── Main.java
 ```
 
 ---
